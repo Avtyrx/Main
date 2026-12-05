@@ -1,7 +1,7 @@
 TDS:RemoveIndex()
 getgenv().AutoSkip = true
 
-TDS:Loadout("Farm", "Boomerang", "Crook Boss", "", "")
+TDS:Loadout("Farm", "Boomerang", "Crook Boss", "Scout", "EvolvedOperator")
 TDS:Mode("Hardcore")
 TDS:GameInfo("Wretched Front", {})
 
@@ -183,4 +183,5 @@ TDS:Sell(4)
 TDS:Sell(14)
 TDS:Sell(20)
 TDS:Sell(19)
-
+TDS:Place("Scout", 33.58119201660156, -0.6821142435073853, 9.561090469360352)
+TDS:Place("EvolvedOperator", 33.22784423828125, -0.573955237865448, 5.592906951904297)
