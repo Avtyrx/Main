@@ -1,7 +1,7 @@
 TDS:RemoveIndex()
 getgenv().AutoSkip = true
 
-TDS:Loadout("Farm", "Boomerang", "Crook Boss", "EvolvedJuggernaut", "EvolvedMechaBase")
+TDS:Loadout("Farm", "Boomerang", "Crook Boss", "EvolvedJuggernaut", "EvolvedKingpin")
 TDS:Mode("Hardcore")
 TDS:GameInfo("Wretched Front", {})
 
@@ -183,5 +183,5 @@ TDS:Sell(4)
 TDS:Sell(14)
 TDS:Sell(20)
 TDS:Sell(19)
-TDS:Place("EvolvedMechaBase", 33.58119201660156, -0.6821142435073853, 9.561090469360352)
+TDS:Place("EvolvedKingpin", 33.58119201660156, -0.6821142435073853, 9.561090469360352)
 TDS:Place("EvolvedJuggernaut", 2.9506521224975586, 1.2790309190750122, 19.73165512084961)
