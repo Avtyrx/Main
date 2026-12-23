@@ -1,7 +1,7 @@
 TDS:RemoveIndex()
 getgenv().AutoSkip = true
 
-TDS:Loadout("Farm", "Boomerang", "Crook Boss", "Minigunner", "EvolvedJuggernaut")
+TDS:Loadout("Farm", "Boomerang", "Crook Boss", "EvolvedMecha Base", "EvolvedJuggernaut")
 TDS:Mode("Hardcore")
 TDS:GameInfo("Wretched Front", {})
 
@@ -183,5 +183,5 @@ TDS:Sell(4)
 TDS:Sell(14)
 TDS:Sell(20)
 TDS:Sell(19)
-TDS:Place("EvolvedJuggernaut", 33.58119201660156, -0.6821142435073853, 9.561090469360352)
-TDS:Place("Minigunner", 2.0100936889648438, 1.384770393371582, 22.596824645996094)
+TDS:Place("EvolvedMecha Base", 33.58119201660156, -0.6821142435073853, 9.561090469360352)
+TDS:Place("EvolvedJuggernaut", 2.9506521224975586, 1.2790309190750122, 19.73165512084961)
