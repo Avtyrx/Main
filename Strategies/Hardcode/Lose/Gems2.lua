@@ -1,187 +1,164 @@
 TDS:RemoveIndex()
 getgenv().AutoSkip = true
 
-TDS:Loadout("Farm", "Boomerang", "Crook Boss", "Scout", "EvolvedOperator")
+TDS:Loadout("Farm", "Boomerang", "Crook Boss", "EvolvedKingpin", "EvolvedOperator")
 TDS:Mode("Hardcore")
 TDS:GameInfo("Wretched Front", {})
 
-TDS:Place("Farm", -10.516651153564453, 1.5438716411590576, 25.086238861083984)
-TDS:Upgrade(1)
-TDS:Place("Farm", -10.58380126953125, 1.5235419273376465, 28.64938735961914)
+TDS:Place("EvolvedOperator", -1.4246530532836914, 1.0071589946746826, -33.824188232421875)
+TDS:Place("Farm", -10.511919975280762, 1.5222527980804443, 28.787431716918945)
+TDS:Upgrade(2)
+TDS:Place("Farm", -10.547450065612793, 1.4677857160568237, 32.30464553833008)
+TDS:Unequip("EvolvedOperator")
+TDS:Equip("EvolvedEnforcer")
 TDS:Ready()
 
 -- [ Wave 1 ] --
-TDS:Place("Farm", -10.546134948730469, 1.4676555395126343, 32.31409454345703)
-TDS:VoteSkip(1)
-TDS:Upgrade(2)
 TDS:Upgrade(3)
+TDS:Place("Farm", -10.465496063232422, 1.379724383354187, 35.961429595947266)
 
 -- [ Wave 2 ] --
-TDS:VoteSkip(2)
-TDS:VoteSkip(2)
-TDS:Upgrade(1)
+TDS:Upgrade(4)
+TDS:Place("Farm", -14.102434158325195, 1.5919348001480103, 25.623388290405273)
+TDS:Upgrade(5)
 
 -- [ Wave 3 ] --
-TDS:VoteSkip(3)
-TDS:Upgrade(2)
+TDS:Place("Farm", -14.09813117980957, 1.5601109266281128, 29.675058364868164)
+TDS:Upgrade(6)
 
 -- [ Wave 4 ] --
-TDS:Place("Boomerang", 5.03586483001709, 1.3589192628860474, 22.64159393310547)
-TDS:Upgrade(4)
-TDS:VoteSkip(4)
-TDS:Upgrade(3)
+TDS:Place("Boomerang", 4.432579517364502, 1.362354040145874, 22.567317962646484)
+TDS:Upgrade(7)
+TDS:Place("Farm", -14.057731628417969, 1.4877570867538452, 33.22340774536133)
+TDS:Upgrade(8)
 
 -- [ Wave 5 ] --
-TDS:Place("Farm", -10.441610336303711, 1.381994605064392, 35.88631820678711)
-TDS:Place("Farm", -10.484979629516602, 1.2862600088119507, 39.51304626464844)
-TDS:VoteSkip(5)
-TDS:Upgrade(5)
-TDS:Upgrade(6)
-TDS:Place("Farm", -14.29411506652832, 1.5820547342300415, 25.3480167388916)
+TDS:Upgrade(7)
+TDS:Place("Farm", -14.030301094055176, 1.3075333833694458, 36.85812759399414)
+TDS:Upgrade(9)
 
 -- [ Wave 6 ] --
-TDS:Upgrade(5)
-TDS:VoteSkip(6)
-TDS:Upgrade(6)
-
--- [ Wave 7 ] --
-TDS:Upgrade(4)
-TDS:Upgrade(7)
-TDS:VoteSkip(7)
-TDS:Upgrade(1)
-
--- [ Wave 8 ] --
 TDS:Upgrade(2)
-TDS:VoteSkip(8)
-
--- [ Wave 9 ] --
-TDS:Upgrade(4)
-TDS:VoteSkip(9)
+TDS:Place("Farm", -17.666399002075195, 1.4994211196899414, 25.712465286254883)
 TDS:Upgrade(3)
 
--- [ Wave 10 ] --
+-- [ Wave 7 ] --
+TDS:Place("Farm", -17.704172134399414, 1.4834647178649902, 29.558713912963867)
+TDS:Upgrade(11)
+TDS:Place("Farm", -17.818721771240234, 1.4793840646743774, 33.27135467529297)
+TDS:Upgrade(12)
+
+-- [ Wave 8 ] --
+TDS:Place("Boomerang", 7.555392265319824, 1.3301631212234497, 22.614646911621094)
+TDS:Upgrade(13)
+TDS:Upgrade(13)
+TDS:Upgrade(4)
 TDS:Upgrade(5)
-TDS:VoteSkip(10)
+
+-- [ Wave 9 ] --
+TDS:Upgrade(2)
 TDS:Upgrade(6)
+TDS:Upgrade(8)
+
+-- [ Wave 10 ] --
+TDS:Upgrade(3)
+TDS:Upgrade(9)
+TDS:Upgrade(10)
+TDS:Upgrade(11)
 
 -- [ Wave 11 ] --
-TDS:Place("Crook Boss", 6.482155799865723, 1.3889966011047363, 27.96990966796875)
-TDS:VoteSkip(11)
-TDS:Upgrade(8)
+TDS:Place("Crook Boss", 6.510764122009277, 1.388254165649414, 27.74895477294922)
 
 -- [ Wave 12 ] --
-TDS:Upgrade(8)
-TDS:Upgrade(7)
-TDS:VoteSkip(12)
-TDS:Place("Farm", -13.84527587890625, 1.553128719329834, 30.179698944091797)
-TDS:Upgrade(9)
-TDS:Place("Farm", -13.898818969726562, 1.4650733470916748, 33.68257141113281)
-TDS:Place("Farm", -15.399690628051758, 1.334964632987976, 37.6700439453125)
+TDS:Upgrade(11)
+TDS:Upgrade(11)
+TDS:Upgrade(14)
 
 -- [ Wave 13 ] --
-TDS:Upgrade(7)
-TDS:Upgrade(9)
+TDS:Upgrade(14)
 TDS:Upgrade(10)
-TDS:Upgrade(10)
-TDS:Upgrade(11)
-TDS:VoteSkip(13)
-TDS:Place("Farm", -14.589064598083496, 1.1508312225341797, 41.546600341796875)
 TDS:Upgrade(12)
-TDS:Upgrade(11)
 
 -- [ Wave 14 ] --
-TDS:Upgrade(9)
-TDS:Upgrade(10)
-TDS:Upgrade(11)
-TDS:VoteSkip(14)
+TDS:Place("Crook Boss", 3.380098342895508, 1.4182181358337402, 27.798437118530273)
 TDS:Upgrade(12)
+TDS:Upgrade(10)
 
 -- [ Wave 15 ] --
-TDS:Upgrade(12)
-TDS:Place("Crook Boss", 3.3469247817993164, 1.4184143543243408, 27.741891860961914)
-TDS:Upgrade(13)
-TDS:VoteSkip(15)
+TDS:Upgrade(15)
+TDS:Upgrade(15)
+TDS:Upgrade(9)
 
 -- [ Wave 16 ] --
-TDS:Upgrade(13)
-TDS:Place("Boomerang", 2.0100936889648438, 1.384770393371582, 22.596824645996094)
-TDS:Upgrade(14)
-TDS:Upgrade(14)
-TDS:Upgrade(14)
-TDS:VoteSkip(16)
+TDS:Upgrade(8)
+TDS:Upgrade(6)
+TDS:Upgrade(5)
 
 -- [ Wave 17 ] --
-TDS:Place("Crook Boss", 0.309964656829834, 1.4472651481628418, 27.75103759765625)
-TDS:Upgrade(15)
-TDS:Upgrade(15)
-TDS:VoteSkip(17)
-TDS:Place("Crook Boss", 6.455304145812988, 1.3764859437942505, 31.104938507080078)
+TDS:Place("Crook Boss", 0.32550668716430664, 1.4471122026443481, 27.747447967529297)
+TDS:Upgrade(16)
+TDS:Upgrade(16)
 
 -- [ Wave 18 ] --
-TDS:Upgrade(16)
-TDS:Upgrade(16)
-TDS:VoteSkip(18)
-TDS:Place("Crook Boss", 3.3599905967712402, 1.4251108169555664, 30.83310317993164)
+TDS:Upgrade(7)
+TDS:Upgrade(13)
+TDS:Place("Boomerang", 1.358180046081543, 1.3893754482269287, 22.569610595703125)
+TDS:Upgrade(17)
+TDS:Upgrade(17)
 
 -- [ Wave 19 ] --
 TDS:Upgrade(17)
-TDS:Upgrade(17)
-TDS:Place("Boomerang", 8.09830379486084, 1.3023085594177246, 22.33671760559082)
+TDS:Place("Boomerang", 6.031832695007324, 1.1613720655441284, 19.96269989013672)
 TDS:Upgrade(18)
 TDS:Upgrade(18)
-TDS:VoteSkip(19)
+TDS:Upgrade(18)
+TDS:Place("Boomerang", 2.9445629119873047, 1.2867623567581177, 19.817407608032227)
+TDS:Upgrade(19)
+TDS:Upgrade(19)
 
 -- [ Wave 20 ] --
-TDS:Upgrade(18)
-TDS:Place("Boomerang", 6.157112121582031, 1.1347649097442627, 19.813627243041992)
 TDS:Upgrade(19)
-TDS:Upgrade(19)
-TDS:Upgrade(19)
-TDS:Place("Boomerang", 2.9506521224975586, 1.2790309190750122, 19.73165512084961)
-TDS:VoteSkip(20)
-TDS:Upgrade(20)
+TDS:Place("Crook Boss", 6.549782752990723, 1.3745803833007812, 30.976715087890625)
 TDS:Upgrade(20)
 
 -- [ Wave 21 ] --
 TDS:Upgrade(20)
-TDS:VoteSkip(21)
+TDS:Place("Crook Boss", 3.3583288192749023, 1.4252293109893799, 30.872615814208984)
+TDS:Upgrade(21)
 
 -- [ Wave 22 ] --
-TDS:VoteSkip(22)
-TDS:Upgrade(8)
-
--- [ Wave 23 ] --
-TDS:VoteSkip(23)
+TDS:Upgrade(21)
+TDS:Upgrade(13)
 
 -- [ Wave 24 ] --
-TDS:Upgrade(13)
-TDS:VoteSkip(24)
-
--- [ Wave 25 ] --
-TDS:VoteSkip(25)
-TDS:Upgrade(15)
+TDS:Upgrade(14)
 
 -- [ Wave 26 ] --
-TDS:Upgrade(18)
-TDS:VoteSkip(26)
-
--- [ Wave 27 ] --
-TDS:Upgrade(4)
-TDS:VoteSkip(27)
+TDS:Upgrade(15)
 
 -- [ Wave 28 ] --
-TDS:Upgrade(14)
-TDS:VoteSkip(28)
+TDS:Upgrade(16)
+TDS:Upgrade(7)
+TDS:Sell(2)
+TDS:Sell(3)
 
 -- [ Wave 29 ] --
-TDS:WaitForWave(29)
-TDS:Sell(8)
-TDS:Sell(13)
-TDS:Sell(15)
-TDS:Sell(18)
 TDS:Sell(4)
+TDS:Sell(5)
+TDS:Sell(6)
+TDS:Sell(8)
+TDS:Sell(9)
+TDS:Sell(10)
+TDS:Sell(11)
+TDS:Sell(12)
+TDS:Place("EvolvedEnforcer", 22.99577522277832, 0.4230373501777649, 10.3770170211792)
+TDS:Place("EvolvedKingpin", 17.230310440063477, 0.44471102952957153, 6.88287353515625)
 TDS:Sell(14)
-TDS:Sell(20)
-TDS:Sell(19)
-TDS:Place("Scout", 33.58119201660156, -0.6821142435073853, 9.561090469360352)
-TDS:Place("EvolvedOperator", 33.22784423828125, -0.573955237865448, 5.592906951904297)
+TDS:Sell(15)
+
+-- [ Wave 30 ] --
+TDS:Sell(16)
+TDS:Sell(13)
+TDS:Sell(7)
+TDS:Sell(17)
+
