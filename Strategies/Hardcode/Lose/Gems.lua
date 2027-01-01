@@ -1,7 +1,7 @@
 TDS:RemoveIndex()
 getgenv().AutoSkip = true
 
-TDS:Loadout("Farm", "Boomerang", "Crook Boss", "Minigunner", "Military Base")
+TDS:Loadout("Farm", "Boomerang", "Crook Boss", "EvolvedOperator", "EvolvedKingpin")
 TDS:Mode("Hardcore")
 TDS:GameInfo("Wretched Front", {})
 
@@ -183,5 +183,5 @@ TDS:Sell(4)
 TDS:Sell(14)
 TDS:Sell(20)
 TDS:Sell(19)
-TDS:Place("Minigunner", 33.58119201660156, -0.6821142435073853, 9.561090469360352)
-TDS:Place("Military Base", 2.9506521224975586, 1.2790309190750122, 19.73165512084961)
+TDS:Place("EvolvedOperator", 33.58119201660156, -0.6821142435073853, 9.561090469360352)
+TDS:Place("EvolvedKingpin", 2.9506521224975586, 1.2790309190750122, 19.73165512084961)
